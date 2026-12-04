@@ -1,0 +1,10 @@
+{
+  "cnn_channels": 32,
+  "haft": {
+    "steps": 50,
+    "base_lr": 0.0001,
+    "tau": 80.0,
+    "low": 0.5,
+    "high": 2.0
+  }
+}

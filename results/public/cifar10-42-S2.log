@@ -1,0 +1,3 @@
+Base trained in 2.625s
+early: rollback error 0, HAFT lr 6.92023e-05
+late: rollback error 0, HAFT lr 0.000191887

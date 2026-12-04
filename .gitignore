@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.gpu-venv/
+output/
+gpu_preflight.txt
+bootstrap_error.txt
+data/
+runs/
+tmp/
+archives/
+*.zip
+*.pt
+*.npz
+*.env
+.env*
