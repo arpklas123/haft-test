@@ -1,0 +1,37 @@
+{
+  "M2": {
+    "lr": 0.0001
+  },
+  "M4_HAFT": {
+    "name": "HAFT-v1",
+    "formula": "lr=base_lr*(low+(high-low)*mean(exp(-age/tau)))",
+    "uses_history": true,
+    "recency": 0.9459121740681131,
+    "mean_age": 4.5,
+    "lr_multiplier": 1.9188682611021697,
+    "lr": 0.000191886826110217,
+    "config": {
+      "steps": 50,
+      "base_lr": 0.0001,
+      "tau": 80.0,
+      "low": 0.5,
+      "high": 2.0
+    }
+  },
+  "HAFT_no_history": {
+    "name": "HAFT-no-history",
+    "formula": "lr=base_lr",
+    "uses_history": false,
+    "recency": null,
+    "mean_age": null,
+    "lr_multiplier": 1.0,
+    "lr": 0.0001,
+    "config": {
+      "steps": 50,
+      "base_lr": 0.0001,
+      "tau": 80.0,
+      "low": 0.5,
+      "high": 2.0
+    }
+  }
+}

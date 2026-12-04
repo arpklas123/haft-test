@@ -1,0 +1,11 @@
+* text=auto
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.html text eol=lf
+*.cmd text eol=crlf
+# Preserve measured artifacts byte-for-byte, including CSV line endings and hashes.
+results/** -text -diff linguist-generated=true
+reports/** -text -diff linguist-generated=true
+*.png binary

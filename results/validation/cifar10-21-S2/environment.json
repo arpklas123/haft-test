@@ -1,0 +1,9 @@
+{
+  "python": "3.13.17",
+  "torch": "2.8.0+cu128",
+  "numpy": "2.2.4",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "threads": 2,
+  "deterministic_algorithms": true
+}

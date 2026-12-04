@@ -1,0 +1,249 @@
+{
+  "synthetic_smoke_only": false,
+  "results": {
+    "early/M0/cnn": {
+      "mia_auc": 0.547256,
+      "forget_gap": 0.0730077475309372,
+      "eval_accuracy": 0.6225000023841858
+    },
+    "early/M0/knn": {
+      "mia_auc": 0.488574,
+      "forget_gap": 0.1584000140428543,
+      "eval_accuracy": 0.5669999718666077
+    },
+    "early/M0/combined": {
+      "mia_auc": 0.535916,
+      "forget_gap": 0.07681706547737122,
+      "eval_accuracy": 0.6134999990463257
+    },
+    "early/reference/cnn": {
+      "mia_auc": 0.49887,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.6179999709129333
+    },
+    "early/reference/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "early/reference/combined": {
+      "mia_auc": 0.498582,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.6169999837875366
+    },
+    "early/M1/cnn": {
+      "mia_auc": 0.547256,
+      "forget_gap": 0.0730077475309372,
+      "eval_accuracy": 0.6225000023841858
+    },
+    "early/M1/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "early/M1/combined": {
+      "mia_auc": 0.53956,
+      "forget_gap": 0.058406196534633636,
+      "eval_accuracy": 0.6165000200271606
+    },
+    "early/M2/cnn": {
+      "mia_auc": 0.544372,
+      "forget_gap": 0.10680310428142548,
+      "eval_accuracy": 0.6330000162124634
+    },
+    "early/M2/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "early/M2/combined": {
+      "mia_auc": 0.536896,
+      "forget_gap": 0.08544248342514038,
+      "eval_accuracy": 0.6265000104904175
+    },
+    "early/M4_HAFT/cnn": {
+      "mia_auc": 0.544644,
+      "forget_gap": 0.10405469685792923,
+      "eval_accuracy": 0.6320000290870667
+    },
+    "early/M4_HAFT/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "early/M4_HAFT/combined": {
+      "mia_auc": 0.537688,
+      "forget_gap": 0.08324375003576279,
+      "eval_accuracy": 0.6290000081062317
+    },
+    "early/HAFT_no_history/cnn": {
+      "mia_auc": 0.544372,
+      "forget_gap": 0.10680310428142548,
+      "eval_accuracy": 0.6330000162124634
+    },
+    "early/HAFT_no_history/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "early/HAFT_no_history/combined": {
+      "mia_auc": 0.536896,
+      "forget_gap": 0.08544248342514038,
+      "eval_accuracy": 0.6265000104904175
+    },
+    "early/reference_ft/cnn": {
+      "mia_auc": 0.49686,
+      "forget_gap": 0.07569530606269836,
+      "eval_accuracy": 0.6309999823570251
+    },
+    "early/reference_ft/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "early/reference_ft/combined": {
+      "mia_auc": 0.497324,
+      "forget_gap": 0.060556236654520035,
+      "eval_accuracy": 0.6299999952316284
+    },
+    "early/M3/cnn": {
+      "mia_auc": 0.49887,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.6179999709129333
+    },
+    "early/M3/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "early/M3/combined": {
+      "mia_auc": 0.498582,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.6169999837875366
+    },
+    "late/M0/cnn": {
+      "mia_auc": 0.567212,
+      "forget_gap": 0.142159566283226,
+      "eval_accuracy": 0.6179999709129333
+    },
+    "late/M0/knn": {
+      "mia_auc": 0.488574,
+      "forget_gap": 0.1584000140428543,
+      "eval_accuracy": 0.5669999718666077
+    },
+    "late/M0/combined": {
+      "mia_auc": 0.553112,
+      "forget_gap": 0.12917044758796692,
+      "eval_accuracy": 0.6150000095367432
+    },
+    "late/reference/cnn": {
+      "mia_auc": 0.49644,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.6340000033378601
+    },
+    "late/reference/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "late/reference/combined": {
+      "mia_auc": 0.496568,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.6259999871253967
+    },
+    "late/M1/cnn": {
+      "mia_auc": 0.567212,
+      "forget_gap": 0.142159566283226,
+      "eval_accuracy": 0.6179999709129333
+    },
+    "late/M1/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "late/M1/combined": {
+      "mia_auc": 0.556676,
+      "forget_gap": 0.1137276440858841,
+      "eval_accuracy": 0.6190000176429749
+    },
+    "late/M2/cnn": {
+      "mia_auc": 0.553828,
+      "forget_gap": 0.11416305601596832,
+      "eval_accuracy": 0.6259999871253967
+    },
+    "late/M2/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "late/M2/combined": {
+      "mia_auc": 0.545488,
+      "forget_gap": 0.09133044630289078,
+      "eval_accuracy": 0.625
+    },
+    "late/M4_HAFT/cnn": {
+      "mia_auc": 0.547484,
+      "forget_gap": 0.11868658661842346,
+      "eval_accuracy": 0.628000020980835
+    },
+    "late/M4_HAFT/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "late/M4_HAFT/combined": {
+      "mia_auc": 0.539748,
+      "forget_gap": 0.09494926780462265,
+      "eval_accuracy": 0.6265000104904175
+    },
+    "late/HAFT_no_history/cnn": {
+      "mia_auc": 0.553828,
+      "forget_gap": 0.11416305601596832,
+      "eval_accuracy": 0.6259999871253967
+    },
+    "late/HAFT_no_history/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "late/HAFT_no_history/combined": {
+      "mia_auc": 0.545488,
+      "forget_gap": 0.09133044630289078,
+      "eval_accuracy": 0.625
+    },
+    "late/reference_ft/cnn": {
+      "mia_auc": 0.495728,
+      "forget_gap": 0.05800443887710571,
+      "eval_accuracy": 0.6290000081062317
+    },
+    "late/reference_ft/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "late/reference_ft/combined": {
+      "mia_auc": 0.496272,
+      "forget_gap": 0.04640355333685875,
+      "eval_accuracy": 0.6274999976158142
+    },
+    "late/M3/cnn": {
+      "mia_auc": 0.49644,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.6340000033378601
+    },
+    "late/M3/knn": {
+      "mia_auc": 0.50141,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.5569999814033508
+    },
+    "late/M3/combined": {
+      "mia_auc": 0.496568,
+      "forget_gap": 0.0,
+      "eval_accuracy": 0.6259999871253967
+    }
+  },
+  "base_seconds": 2.621583100000862,
+  "memory_build_seconds": 0.09339479997288436,
+  "memory_query_seconds": 0.12007989996345714,
+  "checkpoint_bytes": 113841284
+}

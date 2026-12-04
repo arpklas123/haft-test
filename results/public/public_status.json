@@ -1,0 +1,90 @@
+{
+  "status": "completed",
+  "stage": "public",
+  "started": 1796403262.7546675,
+  "jobs": [
+    {
+      "id": "cifar10-21-S1",
+      "dataset": "cifar10",
+      "seed": 21,
+      "scenario": "S1",
+      "status": "completed",
+      "started": 1796403262.7558022,
+      "completed": 1796403277.0612361,
+      "models_identical": 16
+    },
+    {
+      "id": "cifar10-21-S2",
+      "dataset": "cifar10",
+      "seed": 21,
+      "scenario": "S2",
+      "status": "completed",
+      "started": 1796403277.062623,
+      "completed": 1796403289.9042377,
+      "models_identical": 16
+    },
+    {
+      "id": "cifar10-42-S1",
+      "dataset": "cifar10",
+      "seed": 42,
+      "scenario": "S1",
+      "status": "completed",
+      "started": 1796403289.905979,
+      "completed": 1796403302.8089933,
+      "models_identical": 16
+    },
+    {
+      "id": "cifar10-42-S2",
+      "dataset": "cifar10",
+      "seed": 42,
+      "scenario": "S2",
+      "status": "completed",
+      "started": 1796403302.8111901,
+      "completed": 1796403315.7900882,
+      "models_identical": 16
+    },
+    {
+      "id": "svhn-21-S1",
+      "dataset": "svhn",
+      "seed": 21,
+      "scenario": "S1",
+      "status": "completed",
+      "started": 1796403315.7936003,
+      "completed": 1796403329.3600821,
+      "models_identical": 16
+    },
+    {
+      "id": "svhn-21-S2",
+      "dataset": "svhn",
+      "seed": 21,
+      "scenario": "S2",
+      "status": "completed",
+      "started": 1796403329.361558,
+      "completed": 1796403342.2082908,
+      "models_identical": 16
+    },
+    {
+      "id": "svhn-42-S1",
+      "dataset": "svhn",
+      "seed": 42,
+      "scenario": "S1",
+      "status": "completed",
+      "started": 1796403342.2094488,
+      "completed": 1796403355.1798563,
+      "models_identical": 16
+    },
+    {
+      "id": "svhn-42-S2",
+      "dataset": "svhn",
+      "seed": 42,
+      "scenario": "S2",
+      "status": "completed",
+      "started": 1796403355.181119,
+      "completed": 1796403368.032684,
+      "models_identical": 16
+    }
+  ],
+  "message": "Fixed v1 settings; no test-based tuning",
+  "active": null,
+  "completed": 1796403368.0347662
+}

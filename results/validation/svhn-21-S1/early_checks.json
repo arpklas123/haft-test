@@ -1,0 +1,12 @@
+{
+  "rollback_max_probability_error": 0.0,
+  "episode_exposures_per_sample": 4,
+  "memory_remaining": 1000,
+  "M1_cnn_unchanged": true,
+  "no_history_matches_M2": true,
+  "original_additional_training_seconds": 0.4915704000159167,
+  "reference_training_seconds": 0.49411219998728484,
+  "policy_computation_seconds_both_variants": 0.0002465000143274665,
+  "evaluation_seconds": 1.3653173000202514,
+  "M2_gap_to_continued_reference": 0.036736588925123215
+}

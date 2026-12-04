@@ -1,0 +1,26 @@
+{
+  "experiment_version": "v1",
+  "datasets": ["cifar10", "svhn"],
+  "seeds": [21, 42],
+  "scenarios": {
+    "S1": {"episode_size": 500, "per_class": 50},
+    "S2": {"episode_size": 500, "class": 3}
+  },
+  "splits": {"train": 10000, "validation": 2000, "public": 2000, "holdout": 500},
+  "base_size": 9500,
+  "episode_size": 500,
+  "history": ["early", "late"],
+  "base_epochs": 5,
+  "additional_steps": 200,
+  "batch_size": 50,
+  "episode_exposures": 4,
+  "fine_tuning_steps": 50,
+  "methods": ["M0", "M1", "M2", "M3", "M4_HAFT", "HAFT_no_history", "reference", "reference_ft"],
+  "haft_config": "configs/haft-v1.json",
+  "validation_results": "results/validation",
+  "public_results": "results/public",
+  "raw_validation_artifacts": "runs/gpu-validation-v1",
+  "raw_public_artifacts": "runs/gpu-public-v1",
+  "completed_stages": ["validation", "public"],
+  "not_yet_evaluated": ["holdout", "aegis"]
+}

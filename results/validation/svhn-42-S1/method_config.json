@@ -1,0 +1,34 @@
+{
+  "dataset": "svhn",
+  "scenario": "S1",
+  "seed": 42,
+  "evaluation": "validation",
+  "synthetic_smoke_only": false,
+  "settings": {
+    "cnn_channels": 32,
+    "haft": {
+      "steps": 50,
+      "base_lr": 0.0001,
+      "tau": 80.0,
+      "low": 0.5,
+      "high": 2.0
+    }
+  },
+  "effective_haft": {
+    "steps": 50,
+    "base_lr": 0.0001,
+    "tau": 80.0,
+    "low": 0.5,
+    "high": 2.0
+  },
+  "frozen_provenance": {
+    "config_sha256": "6795d0dd61ffd16ddb8c9ee54fa5195cceb2b32dd35ee7f2cf368b4194666576",
+    "implementation_sha256": {
+      "core.py": "4239420b9edccb3c5915ba06121709fe054c6ecd9e52be4321baa6895602cc17",
+      "data.py": "9d66dcda0c633cbb3a2828ccfef983ab17d82c01ae42d9f9b5aefa624396e277",
+      "run.py": "11261e0e3166fbca6ebf1779f827500d665cd2887f87969d174d6ddbe658161d"
+    }
+  },
+  "dataset_sha256": "f0bc29fd1f564dd326eeac280bcdcd120a0b78c166b4e20500b81a6e859e9e11",
+  "no_history_is_identical_to_M2": true
+}
